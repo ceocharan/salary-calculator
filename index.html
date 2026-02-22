@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salary Inspiration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+    <div class="container glass-panel">
+        <header>
+            <h1>Your Value, Quantified.</h1>
+            <p>Enter your monthly salary to see your true earning potential broken down into seconds.</p>
+        </header>
+
+        <div class="input-group">
+            <select id="currencySelect" class="currency-select">
+                <option value="USD" selected>USD ($)</option>
+                <option value="EUR">EUR (€)</option>
+                <option value="GBP">GBP (£)</option>
+                <option value="INR">INR (₹)</option>
+                <option value="JPY">JPY (¥)</option>
+                <option value="CAD">CAD ($)</option>
+                <option value="AUD">AUD ($)</option>
+            </select>
+            <input type="number" id="monthlySalary" placeholder="Enter Monthly Salary" min="0">
+        </div>
+
+        <div class="inspiration-box" id="inspirationQuote">
+            "Your limitation—it's only your imagination."
+        </div>
+
+        <div class="results-grid">
+            <div class="result-card">
+                <span class="label">Yearly</span>
+                <div class="value" id="yearlyVal">$0.00</div>
+                <div class="sub-value" id="yearlyUsd"></div>
+            </div>
+            <div class="result-card">
+                <span class="label">Monthly</span>
+                <div class="value" id="monthlyVal">$0.00</div>
+                <div class="sub-value" id="monthlyUsd"></div>
+            </div>
+            <div class="result-card">
+                <span class="label">Daily</span>
+                <div class="value" id="dailyVal">$0.00</div>
+                <div class="sub-value" id="dailyUsd"></div>
+            </div>
+            <div class="result-card">
+                <span class="label">Hourly</span>
+                <div class="value" id="hourlyVal">$0.00</div>
+                <div class="sub-value" id="hourlyUsd"></div>
+            </div>
+            <div class="result-card">
+                <span class="label">Per Minute</span>
+                <div class="value" id="minuteVal">$0.00</div>
+                <div class="sub-value" id="minuteUsd"></div>
+            </div>
+            <div class="result-card highlight">
+                <span class="label">Per Second</span>
+                <div class="value" id="secondVal">$0.0000</div>
+                <div class="sub-value" id="secondUsd"></div>
+            </div>
+        </div>
+
+        <h2 class="section-title">Purchasing Power</h2>
+        <div class="results-grid commodities-grid">
+            <div class="result-card commodity-card gold">
+                <span class="label">Gold</span>
+                <div class="value" id="goldVal">0g</div>
+                <div class="sub-value" id="yearlyGoldVal"></div>
+            </div>
+            <div class="result-card commodity-card silver">
+                <span class="label">Silver</span>
+                <div class="value" id="silverVal">0g</div>
+                <div class="sub-value" id="yearlySilverVal"></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
